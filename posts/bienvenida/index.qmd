@@ -1,0 +1,70 @@
+---
+draft: true
+title: "Bienvenida al blog"
+description: "Primera entrada: estructura de una publicación con código, figuras, tablas y referencias cruzadas."
+date: 2026-12-10
+categories: [general, quarto]
+code-fold: true
+code-summary: "Ver código"
+---
+
+## Introducción
+
+Esta entrada sirve como plantilla. Cada publicación vive en su propia carpeta dentro de `posts/` con un archivo `index.qmd`, de modo que los datos e imágenes quedan junto al texto.
+
+::: {.callout-tip}
+## Consejo
+Para crear una nueva entrada, copia esta carpeta, cámbiale el nombre y edita el encabezado YAML.
+:::
+
+## Código y figuras
+
+```{r}
+#| label: fig-ejemplo
+#| fig-cap: "Relación entre peso y consumo en el conjunto mtcars."
+
+library(ggplot2)
+
+ggplot(mtcars, aes(x = wt, y = mpg)) +
+  geom_point(size = 2.5, alpha = 0.8, color = "#1f3a5f") +
+  geom_smooth(method = "lm", se = TRUE, color = "#e07a5f") +
+  labs(x = "Peso (1000 lb)", y = "Millas por galón") +
+  theme_minimal(base_size = 13)
+```
+
+Como se observa en la @fig-ejemplo, la relación es negativa.
+
+## Tablas
+
+```{r}
+#| label: tbl-resumen
+#| tbl-cap: "Estadísticos descriptivos de mpg por número de cilindros."
+
+library(dplyr)
+library(knitr)
+
+mtcars |>
+  group_by(cilindros = cyl) |>
+  summarise(
+    n = n(),
+    media = round(mean(mpg), 2),
+    desv_est = round(sd(mpg), 2)
+  ) |>
+  kable()
+```
+
+La @tbl-resumen presenta los resultados agrupados.
+
+## Ecuaciones
+
+El modelo lineal simple se expresa como:
+
+$$
+y_i = \beta_0 + \beta_1 x_i + \varepsilon_i
+$$
+
+## Notas al pie y citas
+
+Quarto admite notas al pie[^1] y bibliografías en formato BibTeX mediante el campo `bibliography:` del encabezado.
+
+[^1]: Las notas aparecen al pasar el cursor por encima.

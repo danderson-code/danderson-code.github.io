@@ -1,0 +1,82 @@
+---
+title: "Plantillas en LaTeX"
+subtitle: "Guía, novela, tesis y artículo diagramados en LaTeX"
+toc: false
+page-layout: full
+---
+
+::: {.chips}
+[Guía](#guia){.chip} [Novela](#novela){.chip} [Tesis](#tesis){.chip} [Artículo](#articulo){.chip}
+:::
+
+## Guía {#guia}
+
+::: {.obra}
+
+::: {.obra-portada}
+[![](img/portada-libro.jpg){fig-alt="Portada del libro Elaboración y Análisis Espacial con Stata 17"}](https://drive.google.com/file/d/1DucwYWooeDnysJcV4iykWgYSu5ZhT5Wj/view?usp=sharing){target="_blank" rel="noopener"}
+:::
+
+::: {.obra-info}
+[Elaboración y Análisis Espacial con Stata 17]{.obra-titulo}
+
+[Guía práctica · Daniel Ramos y Brenda Santivañez]{.obra-meta}
+
+[Abrir en otra pestaña](https://drive.google.com/file/d/1DucwYWooeDnysJcV4iykWgYSu5ZhT5Wj/view?usp=sharing){.boton target="_blank" rel="noopener"} [Descargar PDF](https://drive.google.com/uc?export=download&id=1DucwYWooeDnysJcV4iykWgYSu5ZhT5Wj){.boton .sec}
+:::
+
+:::
+
+## Novela {#novela}
+
+::: {.obra}
+
+::: {.obra-portada}
+[![](img/portada-novela.jpg){fig-alt="Portada de la novela El Día que Todos Olvidamos"}](https://drive.google.com/file/d/1Urz-bJBJ4M7zWnYVRh4ne1R_dPrEV6SB/view?usp=sharing){target="_blank" rel="noopener"}
+:::
+
+::: {.obra-info}
+[El Día que Todos Olvidamos]{.obra-titulo}
+
+[Novela · Daniel Ramos]{.obra-meta}
+
+[Abrir en otra pestaña](https://drive.google.com/file/d/1Urz-bJBJ4M7zWnYVRh4ne1R_dPrEV6SB/view?usp=sharing){.boton target="_blank" rel="noopener"} [Descargar PDF](https://drive.google.com/uc?export=download&id=1Urz-bJBJ4M7zWnYVRh4ne1R_dPrEV6SB){.boton .sec}
+:::
+
+:::
+
+## Tesis {#tesis}
+
+::: {.obra}
+
+::: {.obra-portada}
+[![](img/portada-tesis.jpg){fig-alt="Portada de la plantilla de tesis en LaTeX"}](https://drive.google.com/file/d/1AnGeGKhQLNmffKxcP9xY3t4svNr9w5yQ/view?usp=sharing){target="_blank" rel="noopener"}
+:::
+
+::: {.obra-info}
+[Plantilla de tesis]{.obra-titulo}
+
+[Portada, estructura y formato para tesis de pregrado]{.obra-meta}
+
+[Abrir en otra pestaña](https://drive.google.com/file/d/1AnGeGKhQLNmffKxcP9xY3t4svNr9w5yQ/view?usp=sharing){.boton target="_blank" rel="noopener"} [Descargar PDF](https://drive.google.com/uc?export=download&id=1AnGeGKhQLNmffKxcP9xY3t4svNr9w5yQ){.boton .sec}
+:::
+
+:::
+
+## Artículo {#articulo}
+
+::: {.obra}
+
+::: {.obra-portada}
+[![](img/portada-paper.jpg){fig-alt="Primera página de la plantilla de artículo en LaTeX"}](https://drive.google.com/file/d/1VxqCg69yyxceo8PKfVM7mgdAsM9jaiOv/view?usp=sharing){target="_blank" rel="noopener"}
+:::
+
+::: {.obra-info}
+[Plantilla de artículo científico]{.obra-titulo}
+
+[Estructura IMRaD · citas autor-año con natbib · tipografía Baskerville]{.obra-meta}
+
+[Abrir en otra pestaña](https://drive.google.com/file/d/1VxqCg69yyxceo8PKfVM7mgdAsM9jaiOv/view?usp=sharing){.boton target="_blank" rel="noopener"} [Descargar PDF](https://drive.google.com/uc?export=download&id=1VxqCg69yyxceo8PKfVM7mgdAsM9jaiOv){.boton .sec}
+:::
+
+:::

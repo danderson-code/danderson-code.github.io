@@ -1,0 +1,9 @@
+---
+title: "Research"
+subtitle: "Investigaciones"
+toc: false
+---
+
+::: {.proximamente}
+Próximamente: aquí se publicarán mis investigaciones.
+:::

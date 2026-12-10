@@ -1,0 +1,34 @@
+---
+title: "Sobre mí"
+toc: false
+about:
+  template: jolla
+  image: perfil.png
+  image-alt: "Daniel Ramos"
+  image-shape: round
+  image-width: 230px
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/daniel-anderson-ramos-ayuque-21a09b284/
+    - icon: github
+      text: GitHub
+      href: https://github.com/danderson-code
+    - icon: envelope
+      text: Correo
+      href: mailto:danielandersonramos@gmail.com
+---
+
+Hola, soy Daniel Anderson Ramos Ayuque, bachiller en Economía. Me apasiona el planeamiento estratégico en el sector público, tanto institucional como territorial, porque ahí se definen las prioridades y el rumbo de las instituciones y las regiones.
+
+Me interesa la elaboración de planes estratégicos, la formulación de políticas regionales y la construcción de indicadores de producto y de resultado (inicial, intermedio, final y agregado).
+
+He dictado en el ENEI-Cafae el curso *Construcción e Interpretación de Indicadores Económicos y Sociales*, así como cursos de Power BI.
+
+Programo en RStudio, Stata y Python, y diagramo en LaTeX libros, artículos y tesis (ver [Plantillas en LaTeX](plantillas.qmd)). También disfruto investigar con microdatos del INEI y explorar el mundo de la ciencia de datos.
+
+En este blog comparto lo que investigo y aprendo sobre planeamiento, economía y datos. ¡Bienvenido!
+
+Mi formación y trayectoria están en mi [CV](cv.qmd).
+
+*Las opiniones expresadas son personales y no representan a ninguna institución.*

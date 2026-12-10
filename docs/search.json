@@ -1,0 +1,121 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Daniel Ramos",
+    "section": "",
+    "text": "Daniel Anderson Ramos Ayuque · Bachiller en Economía\nIndicadores, planeamiento y diagramación en LaTeX\nInvestigo sobre planeamiento estratégico, políticas regionales e indicadores con microdatos del INEI, y diagramo libros, artículos y tesis en LaTeX.\nReportes Reproducibles Plantillas en LaTeX"
+  },
+  {
+    "objectID": "index.html#entradas-del-blog",
+    "href": "index.html#entradas-del-blog",
+    "title": "Daniel Ramos",
+    "section": "Entradas del blog",
+    "text": "Entradas del blog\n\nPróximamente: aquí aparecerán las entradas del blog.\n\n\n\n\n\n\nBienvenida al blog\n\n\n\n\n\n\ngeneral\n\n\nquarto\n\n\n\nPrimera entrada: estructura de una publicación con código, figuras, tablas y referencias cruzadas.\n\n\n\n\n\n10 dic 2026\n\n\n2 minutos\n\n\n\n\n\n\nNo hay resultados"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Próximamente: aquí se publicarán mis investigaciones.\n\n\n\n\n Volver arriba"
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Currículum Vitae",
+    "section": "",
+    "text": "Descargar CV (PDF) Abrir en otra pestaña\n\n\n\n\n\n\n Volver arriba"
+  },
+  {
+    "objectID": "reportes.html",
+    "href": "reportes.html",
+    "title": "Reportes Reproducibles",
+    "section": "",
+    "text": "Reportes con código en R para construir indicadores a partir de las encuestas del INEI, de modo que cada resultado pueda replicarse."
+  },
+  {
+    "objectID": "reportes.html#endes",
+    "href": "reportes.html#endes",
+    "title": "Reportes Reproducibles",
+    "section": "ENDES con R",
+    "text": "ENDES con R\nEncuesta Demográfica y de Salud Familiar\nPoblación y salud, en especial de mujeres y niñez."
+  },
+  {
+    "objectID": "reportes.html#enaho",
+    "href": "reportes.html#enaho",
+    "title": "Reportes Reproducibles",
+    "section": "ENAHO con R",
+    "text": "ENAHO con R\nEncuesta Nacional de Hogares\nCondiciones de vida de los hogares."
+  },
+  {
+    "objectID": "reportes.html#ena",
+    "href": "reportes.html#ena",
+    "title": "Reportes Reproducibles",
+    "section": "ENA con R",
+    "text": "ENA con R\nEncuesta Nacional Agropecuaria\nActividad de las unidades agropecuarias."
+  },
+  {
+    "objectID": "reportes.html#enut",
+    "href": "reportes.html#enut",
+    "title": "Reportes Reproducibles",
+    "section": "ENUT con R",
+    "text": "ENUT con R\nEncuesta Nacional de Uso del Tiempo\nDistribución del tiempo entre actividades."
+  },
+  {
+    "objectID": "reportes.html#enapres",
+    "href": "reportes.html#enapres",
+    "title": "Reportes Reproducibles",
+    "section": "ENAPRES con R",
+    "text": "ENAPRES con R\nEncuesta Nacional de Programas Presupuestales\nResultados y productos de los programas presupuestales."
+  },
+  {
+    "objectID": "reportes.html#epen",
+    "href": "reportes.html#epen",
+    "title": "Reportes Reproducibles",
+    "section": "EPEN con R",
+    "text": "EPEN con R\nEncuesta Permanente de Empleo Nacional\nMercado laboral."
+  },
+  {
+    "objectID": "plantillas.html",
+    "href": "plantillas.html",
+    "title": "Plantillas en LaTeX",
+    "section": "",
+    "text": "Guía Novela Tesis Artículo"
+  },
+  {
+    "objectID": "plantillas.html#guia",
+    "href": "plantillas.html#guia",
+    "title": "Plantillas en LaTeX",
+    "section": "Guía",
+    "text": "Guía\n\n\n\n\n\nElaboración y Análisis Espacial con Stata 17\nGuía práctica · Daniel Ramos y Brenda Santivañez\nAbrir en otra pestaña Descargar PDF"
+  },
+  {
+    "objectID": "plantillas.html#novela",
+    "href": "plantillas.html#novela",
+    "title": "Plantillas en LaTeX",
+    "section": "Novela",
+    "text": "Novela\n\n\n\n\n\nEl Día que Todos Olvidamos\nNovela · Daniel Ramos\nAbrir en otra pestaña Descargar PDF"
+  },
+  {
+    "objectID": "plantillas.html#tesis",
+    "href": "plantillas.html#tesis",
+    "title": "Plantillas en LaTeX",
+    "section": "Tesis",
+    "text": "Tesis\n\n\n\n\n\nPlantilla de tesis\nPortada, estructura y formato para tesis de pregrado\nAbrir en otra pestaña Descargar PDF"
+  },
+  {
+    "objectID": "plantillas.html#articulo",
+    "href": "plantillas.html#articulo",
+    "title": "Plantillas en LaTeX",
+    "section": "Artículo",
+    "text": "Artículo\n\n\n\n\n\nPlantilla de artículo científico\nEstructura IMRaD · citas autor-año con natbib · tipografía Baskerville\nAbrir en otra pestaña Descargar PDF"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Sobre mí",
+    "section": "",
+    "text": "Hola, soy Daniel Anderson Ramos Ayuque, bachiller en Economía. Me apasiona el planeamiento estratégico en el sector público, tanto institucional como territorial, porque ahí se definen las prioridades y el rumbo de las instituciones y las regiones.\nMe interesa la elaboración de planes estratégicos, la formulación de políticas regionales y la construcción de indicadores de producto y de resultado (inicial, intermedio, final y agregado).\nHe dictado en el ENEI-Cafae el curso Construcción e Interpretación de Indicadores Económicos y Sociales, así como cursos de Power BI.\nProgramo en RStudio, Stata y Python, y diagramo en LaTeX libros, artículos y tesis (ver Plantillas en LaTeX). También disfruto investigar con microdatos del INEI y explorar el mundo de la ciencia de datos.\nEn este blog comparto lo que investigo y aprendo sobre planeamiento, economía y datos. ¡Bienvenido!\nMi formación y trayectoria están en mi CV.\nLas opiniones expresadas son personales y no representan a ninguna institución.\n\n\n Volver arriba"
+  }
+]

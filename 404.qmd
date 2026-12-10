@@ -1,0 +1,6 @@
+---
+title: "Página no encontrada"
+toc: false
+---
+
+La página que buscas no existe o fue movida. Vuelve al [inicio](index.qmd).

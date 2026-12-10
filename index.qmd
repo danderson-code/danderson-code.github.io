@@ -1,0 +1,67 @@
+---
+pagetitle: "Inicio"
+toc: false
+page-layout: full
+listing:
+  id: entradas
+  contents: posts
+  type: default
+  sort: "date desc"
+  feed: true
+  fields: [date, title, description, categories, reading-time]
+---
+
+::: {.portada}
+
+::: {.portada-texto}
+[Daniel Anderson Ramos Ayuque · Bachiller en Economía]{.eyebrow}
+
+[Indicadores, planeamiento y diagramación en LaTeX]{.portada-titulo}
+
+Investigo sobre planeamiento estratégico, políticas regionales e indicadores con microdatos del INEI, y diagramo libros, artículos y tesis en LaTeX.
+
+[Reportes Reproducibles](reportes.qmd){.boton} [Plantillas en LaTeX](plantillas.qmd){.boton .sec}
+:::
+
+::: {.portada-foto}
+![](perfil.png){fig-alt="Daniel Ramos"}
+:::
+
+:::
+
+::: {.indice}
+
+::: {.fila}
+[01]{.num}
+[Research](research.qmd){.fila-titulo}
+[Mis investigaciones y publicaciones.]{.fila-desc}
+:::
+
+::: {.fila}
+[02]{.num}
+[Reportes Reproducibles](reportes.qmd){.fila-titulo}
+[ENDES, ENAHO, ENA, ENUT, ENAPRES y EPEN con R.]{.fila-desc}
+:::
+
+::: {.fila}
+[03]{.num}
+[CV](cv.qmd){.fila-titulo}
+[Formación, experiencia laboral y docencia.]{.fila-desc}
+:::
+
+::: {.fila}
+[04]{.num}
+[Plantillas en LaTeX](plantillas.qmd){.fila-titulo}
+[Guía, novela, tesis y artículo diagramados.]{.fila-desc}
+:::
+
+:::
+
+## Entradas del blog
+
+::: {.proximamente .entradas-vacio}
+Próximamente: aquí aparecerán las entradas del blog.
+:::
+
+::: {#entradas}
+:::

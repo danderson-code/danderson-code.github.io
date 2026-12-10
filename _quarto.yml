@@ -1,0 +1,88 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - cv/*.pdf
+
+lang: es
+
+website:
+  title: "Daniel Ramos"
+  description: "Blog personal de Daniel Ramos: indicadores, planeamiento, datos y diagramación en LaTeX."
+  site-url: "https://danderson-code.github.io"
+  repo-url: "https://github.com/danderson-code/danderson-code.github.io"
+  favicon: favicon.svg
+  open-graph: true
+  twitter-card: true
+  back-to-top-navigation: true
+  search:
+    location: navbar
+    type: overlay
+
+  navbar:
+    pinned: true
+    collapse-below: md
+    left:
+      - text: "Inicio"
+        href: index.qmd
+      - text: "Research"
+        href: research.qmd
+      - text: "Reportes Reproducibles"
+        menu:
+          - text: "Ver todos los reportes"
+            href: reportes.qmd
+          - text: "---"
+          - text: "ENDES con R"
+            href: reportes.qmd#endes
+          - text: "ENAHO con R"
+            href: reportes.qmd#enaho
+          - text: "ENA con R"
+            href: reportes.qmd#ena
+          - text: "ENUT con R"
+            href: reportes.qmd#enut
+          - text: "ENAPRES con R"
+            href: reportes.qmd#enapres
+          - text: "EPEN con R"
+            href: reportes.qmd#epen
+      - text: "CV"
+        href: cv.qmd
+      - text: "Plantillas en LaTeX"
+        href: plantillas.qmd
+      - text: "Sobre mí"
+        href: about.qmd
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/daniel-anderson-ramos-ayuque-21a09b284/
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com/danderson-code
+        aria-label: GitHub
+      - icon: rss
+        href: index.xml
+        aria-label: RSS
+
+  page-footer:
+    border: true
+    left: "© 2026 Daniel Ramos"
+    right: "Publicado con Quarto"
+
+format:
+  html:
+    theme: [default, custom.scss]
+    css: styles.css
+    toc: false
+    code-copy: true
+    code-overflow: wrap
+    smooth-scroll: true
+    anchor-sections: true
+    link-external-newwindow: true
+    fig-align: center
+    fig-format: svg
+    citations-hover: true
+    footnotes-hover: true
+    number-sections: false
+
+execute:
+  freeze: auto
+  warning: false
+  message: false

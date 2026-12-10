@@ -1,0 +1,13 @@
+---
+title: "Currículum Vitae"
+toc: false
+page-layout: full
+---
+
+[Descargar CV (PDF)](cv/CV_Daniel_Ramos.pdf){.boton download="CV_Daniel_Ramos.pdf"} [Abrir en otra pestaña](cv/CV_Daniel_Ramos.pdf){.boton .sec target="_blank"}
+
+::: {.cv-visor}
+```{=html}
+<iframe src="cv/CV_Daniel_Ramos.pdf#view=FitH" title="Currículum Vitae de Daniel Ramos" loading="lazy"></iframe>
+```
+:::

@@ -1,0 +1,60 @@
+---
+title: "Reportes Reproducibles"
+subtitle: "Indicadores con microdatos del INEI, con código en R"
+page-layout: full
+toc: false
+---
+
+Reportes con código en R para construir indicadores a partir de las encuestas del INEI, de modo que cada resultado pueda replicarse.
+
+::: {.encuestas}
+
+::: {.encuesta}
+## ENDES con R {#endes}
+
+[Encuesta Demográfica y de Salud Familiar]{.encuesta-nombre}
+
+Población y salud, en especial de mujeres y niñez.
+:::
+
+::: {.encuesta}
+## ENAHO con R {#enaho}
+
+[Encuesta Nacional de Hogares]{.encuesta-nombre}
+
+Condiciones de vida de los hogares.
+:::
+
+::: {.encuesta}
+## ENA con R {#ena}
+
+[Encuesta Nacional Agropecuaria]{.encuesta-nombre}
+
+Actividad de las unidades agropecuarias.
+:::
+
+::: {.encuesta}
+## ENUT con R {#enut}
+
+[Encuesta Nacional de Uso del Tiempo]{.encuesta-nombre}
+
+Distribución del tiempo entre actividades.
+:::
+
+::: {.encuesta}
+## ENAPRES con R {#enapres}
+
+[Encuesta Nacional de Programas Presupuestales]{.encuesta-nombre}
+
+Resultados y productos de los programas presupuestales.
+:::
+
+::: {.encuesta}
+## EPEN con R {#epen}
+
+[Encuesta Permanente de Empleo Nacional]{.encuesta-nombre}
+
+Mercado laboral.
+:::
+
+:::

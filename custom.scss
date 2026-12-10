@@ -1,0 +1,36 @@
+/*-- scss:defaults --*/
+// Paleta: negro y gris
+$negro:   #111111;
+$gris:  #5a5a5a;
+$fondo:   #f3f3f3;
+$gris-claro: #e8e8e8;
+
+$font-family-sans-serif: "Palatino Linotype", Palatino, "Book Antiqua", "TeX Gyre Pagella", "URW Palladio L", "P052", Georgia, serif;
+$font-family-monospace: Menlo, Consolas, "DejaVu Sans Mono", monospace;
+$headings-font-family: $font-family-sans-serif;
+$headings-font-weight: 600;
+$headings-color: $negro;
+
+$body-bg: #ffffff;
+$body-color: #111111;
+$primary: $gris;
+$link-color: $gris;
+$link-hover-color: $negro;
+$link-decoration: underline;
+
+$font-size-root: 18px;
+$line-height-base: 1.65;
+
+$border-radius: 8px;
+$border-radius-sm: 6px;
+$border-radius-lg: 12px;
+
+$navbar-bg: #ffffff;
+$navbar-fg: $negro;
+$navbar-hl: #6b6b6b;
+
+$code-color: $gris;
+$code-bg: $fondo;
+
+/*-- scss:rules --*/
+// Los componentes (tarjetas, botones, visores, etc.) están en styles.css
